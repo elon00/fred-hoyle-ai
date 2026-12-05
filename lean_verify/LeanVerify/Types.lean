@@ -1,12 +1,6 @@
+-- Grounded in fred-hoyle-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=HOYLE)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def fred_hoyle_aiInitialPrice : Nat := 100000
+def fred_hoyle_aiSlope : Nat := 10
+def fred_hoyle_aiDecimals : Nat := 9
 end LeanVerify
